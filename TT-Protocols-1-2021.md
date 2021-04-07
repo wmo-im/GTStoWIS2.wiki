@@ -18,10 +18,10 @@ Participants
 3.	Confirm closed issues (10 min)
 4.	Discuss TT-Protocols INFO Paper (10 min) 
 5.	Review open issues (30 min)
-* #18 add an API call to build a message
-* #17 do we permit space character in topic or file names?
-* #15 Is Server-Side Filtering a requirement for MQP?
-* #9 MQP Topic structure
+* [#18](https://github.com/wmo-im/GTStoWIS2/issues/18) add an API call to build a message
+* [#17](https://github.com/wmo-im/GTStoWIS2/issues/17) do we permit space character in topic or file names?
+* [#15](https://github.com/wmo-im/GTStoWIS2/issues/15) Is Server-Side Filtering a requirement for MQP?
+* [#9](https://github.com/wmo-im/GTStoWIS2/issues/9) MQP Topic structure
 6)	AoB
 
 ## Minutes
