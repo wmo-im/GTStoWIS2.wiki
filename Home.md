@@ -17,6 +17,7 @@ TT-Protocols specifies the protocols and interfaces of, and oversees pilot-proje
 |Mr David PODEUR|MF|[@davidpodeur](https://github.com/davidpodeur)
 |Mr Ian MCDONALD|EUMETSAT|[@McDonald-Ian](https://github.com/McDonald-Ian)
 |Mr Ján OSUSKY|HMEI|[@josusky](https://github.com/josusky)
+|Mr Renan RODRIGUES|INMET|[renan.rodrigues@inmet.gov.br ](mailto:renan.rodrigues@inmet.gov.br)
 |Mr Tatsuya NOYORI|JMA|[tatsuya.noyori@met.kishou.go.jp](mailto:tatsuya.noyori@met.kishou.go.jp)
 |Mr Enrico FUCILE|WMO Secretariat|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
 |Mr Timo Pröscholdt|WMO Secretariat|[@kurt-hectic](https://github.com/orgs/wmo-im/people/kurt-hectic)
