@@ -4,6 +4,6 @@
   * [TT-Protocols 2021-1 (2021-01-29)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-1-2021)
   * [TT-Protocols 2021-2 (2021-03-18)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-2-2021)
   * [TT-Protocols 2021-3 (2021-06-09)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-3-2021)
-  * [TT-Protocols 2021-4 (2021-11-24)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-4-2021)
+  * [TT-Protocols 2021-4 (2021-12-01)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-4-2021)
 
 ![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png)
