@@ -15,9 +15,6 @@
 - Timo Proescholdt (WMO)
 - Xiaoxia Chen (WMO)
 
-**Absent**
-- Peter SILVA (ECCC)
-- Tatsuya NOYORI (JMA)
 
 ## Agenda & Minutes
 1. Opening
