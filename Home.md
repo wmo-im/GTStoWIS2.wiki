@@ -21,3 +21,4 @@ TT-Protocols specifies the protocols and interfaces of, and oversees pilot-proje
 |Mr Renan RODRIGUES|INMET|
 |Mr Enrico FUCILE|WMO Secretariat|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
 |Mr Timo Pröscholdt|WMO Secretariat|[@kurt-hectic](https://github.com/orgs/wmo-im/people/kurt-hectic)
+|Ms Xiaoxia CHEN|WMO Secretariat|[@chenxiaoxia2019](https://github.com/orgs/wmo-im/people/chenxiaoxia2019)
