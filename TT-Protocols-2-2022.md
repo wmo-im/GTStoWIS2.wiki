@@ -1,4 +1,4 @@
-# Minutes – TT-Protocols 3-2022
+# Minutes – TT-Protocols 2-2022
 10 May 2022 12:00-13:00UTC
 
 ## Participants
