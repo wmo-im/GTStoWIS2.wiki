@@ -1,4 +1,4 @@
-# Minutes – TT-Protocols 2-2022
+# Minutes – TT-Protocols 1-2022
 10/03/2022 – 12-13:00h (Geneva time)
 
 ## Participants
