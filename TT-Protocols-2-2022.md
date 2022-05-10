@@ -22,6 +22,10 @@
 
 
 ## Agenda 
+1. Opening
+2. Review of last meeting minutes and [actions](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-1-2022#actions)
+3. AoB
+4. Next meeting
 
 ## Notes
 
