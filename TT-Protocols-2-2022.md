@@ -37,11 +37,11 @@
 2. Review of last meeting minutes and [actions](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-1-2022#actions)
    * Peter calls for the team members to review all the issues till the next meeting.
 3. AoB
-   * Peter presented the update from ET-W2AT about the topic hierarchy and topic structure, including the adoption of GeoJSON message structure and retpath, data-id, resource-type etc.
+   * Peter presented the update from ET-W2AT about the topic hierarchy and message structure, including the adoption of GeoJSON message structure and retpath, data-id, resource-type, etc.
    * The team discussed the AMQP and MQTT
      * Antje: DWD uses both rabbitMQ and Mosquitto
      * Peter: ECCC will keep both AMQP and MQTT in their stack
-   * The team agreed to meet on every 2nd week of the month
+   * The team agreed to meet every 2nd week of the month
 
 ## Actions
   * [X] **Xiaoxia**: to share the [meeting note of ET-W2AT on 9th May](https://wmoomm.sharepoint.com/:b:/s/wmocpdb/Ech78Pb1k_9Jvde0uB-Ir0MB4giLGIaMBjelE0sETNhYRw?e=0ehXK5) (including the latest update on Topic hierarchy and Message Structure)
