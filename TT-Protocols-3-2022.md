@@ -28,11 +28,20 @@
 1. Opening
 2. Review of last meeting minutes and [actions](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-2-2022#actions)
 3. AoB
+   - #57 decision: pubtime Z is required.
+   - #70 decision: queue sharing is required for an MQP protocol to be added to the supported list. 
+   - #90 partitioned transfer explicitly omitted from revised message schema from Jan.
+
 
 ## Notes
 
 
 ## Actions
 
+- Antje to continue work on branch to bring 3-letter country codes into the GTStoWIS module.
+- Peter to open a new issue about "GTS" tree being discussed by ET-W2AT.
+
 
 ## Next meeting  
+
+Every second Tuesday of the Month, so July 12th.
