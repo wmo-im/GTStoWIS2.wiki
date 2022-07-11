@@ -26,8 +26,22 @@
 
 ## Agenda 
 1. Opening
+
 2. Review of last meeting minutes and [actions](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-3-2022#actions)
-3. Review the issues
+
+3. Lack of mandate.
+
+   As the chair, I no longer know what tt-protocols is supposed to deliver. We were supposed to:
+
+   * identify message queueing protocols for use. It looks like ET-AT has adopted MQTT.
+   * identify a message format. ET-AT has established their own: https://github.com/wmo-im/wis2-notification-message.
+   * part of identifying the message format, was establishing a topic hierarchy. That preparatory work from us
+     has taken root, and is now codified here: https://github.com/wmo-im/wis2-topic-hierarchy
+   * we had a proposal for GTStoWIS2 topic mapping, but that entire approach was called into question at the last few wis2box/ETAT meetings, with people going back to suggesting TTAAii mapping. So it isn't clear that further work on the mapping module is relevant either.
+
+   We did a lot of foot-work and background, and sharing, and it looks like it worked. It seems ET-AT now has answers to all the questions posed to TT-protocols. I have asked for clarification of the mandate.
+
+4. Review the issues.
 
 ## Notes
 
