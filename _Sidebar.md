@@ -10,5 +10,5 @@
   * [TT-Protocols 2022-3 (2022-06-14)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-3-2022)
   * [TT-Protocols 2022-4 (2022-07-12)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-4-2022)
   * [TT-Protocols 2022-5 (2022-08-16)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-5-2022)
-
+  * [TT-Protocols 2022-6 (2022-09-20)](https://github.com/wmo-im/GTStoWIS2/wiki/TT-Protocols-6-2022)
 ![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png)
