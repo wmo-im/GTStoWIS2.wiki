@@ -31,7 +31,9 @@
 
 3. Review the issues.
 
-4. Next meeting
+4. Discussion for new branch for Table A updates.
+
+5. Next meeting
 
 ## Actions
 
